@@ -1,5 +1,7 @@
 # 王耀海 · AI 交互设计作品集（修订预览版）
 
+> 本项目的自有源代码采用 [MIT 许可证](./LICENSE)，允许修改、分发和商用，请保留版权声明和许可文本。作品集文案、案例资料、照片、截图、视频、PDF 和设计稿不在本许可范围内。字体分别遵循 [Inter](public/fonts/Inter-LICENSE.txt) 和 [Noto](public/fonts/OFL.txt) 的许可。第三方代码和素材沿用各自的许可，另有声明的内容以原声明为准。
+
 现有 Astro 工程的本地修订稿：**18 页、16:9 网页与 PDF**，面向 2027 届 AI 创新交互设计方向。原 22 页草稿和原始素材保留；本轮没有部署、公开发布或修改其他产品源码。
 
 本版本仍是修订预览版。个人职责、实际项目周期、TasteTwin 素材公开许可及联系方式等缺口集中在 [docs/portfolio-evidence-gaps.md](docs/portfolio-evidence-gaps.md)。阅读页移除了内部 TODO，不代表这些事实已确认，也不代表已可正式投递。
